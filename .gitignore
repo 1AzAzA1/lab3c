@@ -1,0 +1,11 @@
+*.o
+lab3
+a.out
+output.txt
+test_1000.txt
+test_3000.txt
+test_6000.txt
+test_10000.txt
+test_15000.txt
+test_20000.txt
+test_25000.txt
